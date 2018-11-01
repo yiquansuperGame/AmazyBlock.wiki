@@ -1,5 +1,5 @@
 AmazyBlock Game PRIVACY POLICY
-Effective Date: 20th August, 2018
+Effective Date: 2018-11-1
 
 Thank you for playing our games! This Privacy Policy describes:
 
