@@ -1,4 +1,4 @@
-AmazyBlock Game PRIVACY POLICY
+StickBlock Game PRIVACY POLICY
 Effective Date: 2018-11-1
 
 Thank you for playing our games! This Privacy Policy describes:
@@ -6,12 +6,12 @@ Thank you for playing our games! This Privacy Policy describes:
 The ways we collect personal data about you and why we do so
 How we use your personal data, and
 The choices you have about your personal data.
-This Privacy Policy applies to AmazyBlock Game, about websites and related services, which we here collectively call the Service.  If we make any material changes, we will notify you by posting a notice in the Service prior to the change becoming effective. Your continued use of the Service after the effective date will be subject to the new Privacy Policy.
+This Privacy Policy applies to StickBlock Game, about websites and related services, which we here collectively call the Service.  If we make any material changes, we will notify you by posting a notice in the Service prior to the change becoming effective. Your continued use of the Service after the effective date will be subject to the new Privacy Policy.
 
 CONTACT US
 If you have questions about data protection, or if you have any requests for resolving issues with your personal data, we encourage you to primarily contact us through the game so we can reply to you more quickly.
 
-email: yuhuahudie@hotmail.com
+email: goodwingameplay@gmail.com
 
 THE DATA WE COLLECT
 Data you provide us.
